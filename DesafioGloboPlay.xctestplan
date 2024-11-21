@@ -1,0 +1,25 @@
+{
+  "configurations" : [
+    {
+      "id" : "2EDCF57D-834C-4673-A130-5D058F82AA45",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:DesafioGloboPlay.xcodeproj",
+        "identifier" : "6CC6FFBF2CE6D16E00D08A84",
+        "name" : "DesafioGloboPlayTests"
+      }
+    }
+  ],
+  "version" : 1
+}
