@@ -1,0 +1,572 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		BDCDD51B2CF4C7F400F43C46 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BDCDD4FC2CF4C7F300F43C46 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BDCDD5032CF4C7F300F43C46;
+			remoteInfo = "globoplay-desafio-tecnico";
+		};
+		BDCDD5252CF4C7F400F43C46 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BDCDD4FC2CF4C7F300F43C46 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BDCDD5032CF4C7F300F43C46;
+			remoteInfo = "globoplay-desafio-tecnico";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BDCDD5042CF4C7F300F43C46 /* globoplay-desafio-tecnico.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "globoplay-desafio-tecnico.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BDCDD51A2CF4C7F400F43C46 /* globoplay-desafio-tecnicoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "globoplay-desafio-tecnicoTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BDCDD5242CF4C7F400F43C46 /* globoplay-desafio-tecnicoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "globoplay-desafio-tecnicoUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		BDCDD52C2CF4C7F400F43C46 /* Exceptions for "globoplay-desafio-tecnico" folder in "globoplay-desafio-tecnico" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = BDCDD5032CF4C7F300F43C46 /* globoplay-desafio-tecnico */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		BDCDD5062CF4C7F300F43C46 /* globoplay-desafio-tecnico */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BDCDD52C2CF4C7F400F43C46 /* Exceptions for "globoplay-desafio-tecnico" folder in "globoplay-desafio-tecnico" target */,
+			);
+			path = "globoplay-desafio-tecnico";
+			sourceTree = "<group>";
+		};
+		BDCDD51D2CF4C7F400F43C46 /* globoplay-desafio-tecnicoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "globoplay-desafio-tecnicoTests";
+			sourceTree = "<group>";
+		};
+		BDCDD5272CF4C7F400F43C46 /* globoplay-desafio-tecnicoUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "globoplay-desafio-tecnicoUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BDCDD5012CF4C7F300F43C46 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDCDD5172CF4C7F400F43C46 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDCDD5212CF4C7F400F43C46 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BDCDD4FB2CF4C7F300F43C46 = {
+			isa = PBXGroup;
+			children = (
+				BDCDD5062CF4C7F300F43C46 /* globoplay-desafio-tecnico */,
+				BDCDD51D2CF4C7F400F43C46 /* globoplay-desafio-tecnicoTests */,
+				BDCDD5272CF4C7F400F43C46 /* globoplay-desafio-tecnicoUITests */,
+				BDCDD5052CF4C7F300F43C46 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BDCDD5052CF4C7F300F43C46 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BDCDD5042CF4C7F300F43C46 /* globoplay-desafio-tecnico.app */,
+				BDCDD51A2CF4C7F400F43C46 /* globoplay-desafio-tecnicoTests.xctest */,
+				BDCDD5242CF4C7F400F43C46 /* globoplay-desafio-tecnicoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BDCDD5032CF4C7F300F43C46 /* globoplay-desafio-tecnico */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BDCDD52D2CF4C7F400F43C46 /* Build configuration list for PBXNativeTarget "globoplay-desafio-tecnico" */;
+			buildPhases = (
+				BDCDD5002CF4C7F300F43C46 /* Sources */,
+				BDCDD5012CF4C7F300F43C46 /* Frameworks */,
+				BDCDD5022CF4C7F300F43C46 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BDCDD5062CF4C7F300F43C46 /* globoplay-desafio-tecnico */,
+			);
+			name = "globoplay-desafio-tecnico";
+			packageProductDependencies = (
+			);
+			productName = "globoplay-desafio-tecnico";
+			productReference = BDCDD5042CF4C7F300F43C46 /* globoplay-desafio-tecnico.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BDCDD5192CF4C7F400F43C46 /* globoplay-desafio-tecnicoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BDCDD5322CF4C7F400F43C46 /* Build configuration list for PBXNativeTarget "globoplay-desafio-tecnicoTests" */;
+			buildPhases = (
+				BDCDD5162CF4C7F400F43C46 /* Sources */,
+				BDCDD5172CF4C7F400F43C46 /* Frameworks */,
+				BDCDD5182CF4C7F400F43C46 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BDCDD51C2CF4C7F400F43C46 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BDCDD51D2CF4C7F400F43C46 /* globoplay-desafio-tecnicoTests */,
+			);
+			name = "globoplay-desafio-tecnicoTests";
+			packageProductDependencies = (
+			);
+			productName = "globoplay-desafio-tecnicoTests";
+			productReference = BDCDD51A2CF4C7F400F43C46 /* globoplay-desafio-tecnicoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BDCDD5232CF4C7F400F43C46 /* globoplay-desafio-tecnicoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BDCDD5352CF4C7F400F43C46 /* Build configuration list for PBXNativeTarget "globoplay-desafio-tecnicoUITests" */;
+			buildPhases = (
+				BDCDD5202CF4C7F400F43C46 /* Sources */,
+				BDCDD5212CF4C7F400F43C46 /* Frameworks */,
+				BDCDD5222CF4C7F400F43C46 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BDCDD5262CF4C7F400F43C46 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BDCDD5272CF4C7F400F43C46 /* globoplay-desafio-tecnicoUITests */,
+			);
+			name = "globoplay-desafio-tecnicoUITests";
+			packageProductDependencies = (
+			);
+			productName = "globoplay-desafio-tecnicoUITests";
+			productReference = BDCDD5242CF4C7F400F43C46 /* globoplay-desafio-tecnicoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BDCDD4FC2CF4C7F300F43C46 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					BDCDD5032CF4C7F300F43C46 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					BDCDD5192CF4C7F400F43C46 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = BDCDD5032CF4C7F300F43C46;
+					};
+					BDCDD5232CF4C7F400F43C46 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = BDCDD5032CF4C7F300F43C46;
+					};
+				};
+			};
+			buildConfigurationList = BDCDD4FF2CF4C7F300F43C46 /* Build configuration list for PBXProject "globoplay-desafio-tecnico" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BDCDD4FB2CF4C7F300F43C46;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BDCDD5052CF4C7F300F43C46 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BDCDD5032CF4C7F300F43C46 /* globoplay-desafio-tecnico */,
+				BDCDD5192CF4C7F400F43C46 /* globoplay-desafio-tecnicoTests */,
+				BDCDD5232CF4C7F400F43C46 /* globoplay-desafio-tecnicoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BDCDD5022CF4C7F300F43C46 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDCDD5182CF4C7F400F43C46 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDCDD5222CF4C7F400F43C46 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BDCDD5002CF4C7F300F43C46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDCDD5162CF4C7F400F43C46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDCDD5202CF4C7F400F43C46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BDCDD51C2CF4C7F400F43C46 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BDCDD5032CF4C7F300F43C46 /* globoplay-desafio-tecnico */;
+			targetProxy = BDCDD51B2CF4C7F400F43C46 /* PBXContainerItemProxy */;
+		};
+		BDCDD5262CF4C7F400F43C46 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BDCDD5032CF4C7F300F43C46 /* globoplay-desafio-tecnico */;
+			targetProxy = BDCDD5252CF4C7F400F43C46 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BDCDD52E2CF4C7F400F43C46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KSCMH866UD;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "globoplay-desafio-tecnico/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aline.globoplay-desafio-tecnico";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BDCDD52F2CF4C7F400F43C46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KSCMH866UD;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "globoplay-desafio-tecnico/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aline.globoplay-desafio-tecnico";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BDCDD5302CF4C7F400F43C46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BDCDD5312CF4C7F400F43C46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BDCDD5332CF4C7F400F43C46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KSCMH866UD;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aline.globoplay-desafio-tecnicoTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/globoplay-desafio-tecnico.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/globoplay-desafio-tecnico";
+			};
+			name = Debug;
+		};
+		BDCDD5342CF4C7F400F43C46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KSCMH866UD;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aline.globoplay-desafio-tecnicoTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/globoplay-desafio-tecnico.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/globoplay-desafio-tecnico";
+			};
+			name = Release;
+		};
+		BDCDD5362CF4C7F400F43C46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KSCMH866UD;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aline.globoplay-desafio-tecnicoUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "globoplay-desafio-tecnico";
+			};
+			name = Debug;
+		};
+		BDCDD5372CF4C7F400F43C46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KSCMH866UD;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.aline.globoplay-desafio-tecnicoUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "globoplay-desafio-tecnico";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BDCDD4FF2CF4C7F300F43C46 /* Build configuration list for PBXProject "globoplay-desafio-tecnico" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BDCDD5302CF4C7F400F43C46 /* Debug */,
+				BDCDD5312CF4C7F400F43C46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BDCDD52D2CF4C7F400F43C46 /* Build configuration list for PBXNativeTarget "globoplay-desafio-tecnico" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BDCDD52E2CF4C7F400F43C46 /* Debug */,
+				BDCDD52F2CF4C7F400F43C46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BDCDD5322CF4C7F400F43C46 /* Build configuration list for PBXNativeTarget "globoplay-desafio-tecnicoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BDCDD5332CF4C7F400F43C46 /* Debug */,
+				BDCDD5342CF4C7F400F43C46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BDCDD5352CF4C7F400F43C46 /* Build configuration list for PBXNativeTarget "globoplay-desafio-tecnicoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BDCDD5362CF4C7F400F43C46 /* Debug */,
+				BDCDD5372CF4C7F400F43C46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BDCDD4FC2CF4C7F300F43C46 /* Project object */;
+}
